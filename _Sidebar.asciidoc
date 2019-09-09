@@ -1,0 +1,3 @@
+https://stefanschade.github.io/StefanSchade/[Stefan Schade's GitHub Overview]
+
+image::https://github.com/StefanSchade/StefanSchade/blob/master/images/StefanSchade_01_TransparentBG.png[StefanSchade]
