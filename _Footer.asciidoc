@@ -1,0 +1,3 @@
+Sources:
+
+Bai13 https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
