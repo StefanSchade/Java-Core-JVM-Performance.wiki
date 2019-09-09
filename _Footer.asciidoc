@@ -10,5 +10,5 @@ must watch:
 * https://www.youtube.com/watch?v=wgQBz2Ldhvk[Java Performance Puzzlers (Douglas Hawkins)]
 * https://www.youtube.com/watch?v=8wHx31mvSLY&t=1220s[JVM Performance Tuning at Twitter (Attila Szegedi, Hungary)]
 * https://www.youtube.com/watch?v=a-U0so9FfqQ [JVM Mechanics (Douglas Hawkins)]
-* []
-* []
+* https://www.youtube.com/watch?v=ZBJ0u9MaKtM[https://www.youtube.com/watch?v=ZBJ0u9MaKtM]
+* https://www.youtube.com/watch?v=UnaNQgzw4zY[Garbage collection in Java, with Animation and discussion of G1 GC]
