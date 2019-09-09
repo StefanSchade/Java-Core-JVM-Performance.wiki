@@ -1,9 +1,9 @@
 Sources:
 
-. Bai13 https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
-. Shi17 https://www.youtube.com/watch?v=OYpTn0nWKR4&t=235s[10,000 Java performance tips over 15 years? (by Jack Shirazi)]
-. Gre18  https://www.udemy.com/java-memory-management/[Java Memory Management (Matt Greencroft, Udemy)]
-. Mun19  https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[Java in Depth (Dheeru Mundluru, Udemy)]
+* *Bai13* https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
+* *Shi17* https://www.youtube.com/watch?v=OYpTn0nWKR4&t=235s[10,000 Java performance tips over 15 years? (by Jack Shirazi)]
+* *Gre18*  https://www.udemy.com/java-memory-management/[Java Memory Management (Matt Greencroft, Udemy)]
+* *Mun19*  https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[Java in Depth (Dheeru Mundluru, Udemy)]
 
 must watch:
 
