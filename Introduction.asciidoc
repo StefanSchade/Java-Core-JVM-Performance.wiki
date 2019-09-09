@@ -1,4 +1,0 @@
-This project contains some notes on Memory Management in Java. 
-
-Sources:
-https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
