@@ -1,5 +1,5 @@
 Sources:
 
 * Bai13 https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
-* Gre18  https://www.udemy.com/java-memory-management/learn/lecture/6057470[Java Memory Management (Matt Greencroft, Udemy)]
-* Mun  https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/learn/lecture/12451530#overview[Java in Depth (Dheeru Mundluru, Udemy)]
+* Gre18  https://www.udemy.com/java-memory-management/[Java Memory Management (Matt Greencroft, Udemy)]
+* Mun19  https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[Java in Depth (Dheeru Mundluru, Udemy)]
