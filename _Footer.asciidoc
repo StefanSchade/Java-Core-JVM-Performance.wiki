@@ -1,14 +1,18 @@
 Sources:
 
-* *Bai13* https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[How to write Memory Efficient Code (Chris Bailey, IBM)]
-* *Shi17* https://www.youtube.com/watch?v=OYpTn0nWKR4&t=235s[10,000 Java performance tips over 15 years? (by Jack Shirazi)]
-* *Gre18*  https://www.udemy.com/java-memory-management/[Java Memory Management (Matt Greencroft, Udemy)]
-* *Mun19*  https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[Java in Depth (Dheeru Mundluru, Udemy)]
+. https://www.youtube.com/watch?v=f2aNWtt0QRo&t=2735s[_How to write Memory Efficient Code (Chris Bailey, IBM 2013)_]
+. https://www.youtube.com/watch?v=OYpTn0nWKR4&t=235s[_10,000 Java performance tips over 15 years? (Jack Shirazi 2015)_]
+. https://www.udemy.com/java-memory-management/[_Java Memory Management_ (Matt Greencroft, Udemy 2018)]
+. https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[_Java in Depth (Dheeru Mundluru, Udemy 2019)_]
+. https://www.udemy.com/course/java-9-performance-optimization-and-modularization/[_Java 9 Performance Optimization and Modularization_] https://www.udemy.com/user/packtpublishing/[(packt, Udemy) 1017]
 
 must watch:
 
-* https://www.youtube.com/watch?v=wgQBz2Ldhvk[Java Performance Puzzlers (Douglas Hawkins)]
-* https://www.youtube.com/watch?v=8wHx31mvSLY&t=1220s[JVM Performance Tuning at Twitter (Attila Szegedi, Hungary)]
-* https://www.youtube.com/watch?v=a-U0so9FfqQ [JVM Mechanics (Douglas Hawkins)]
-* https://www.youtube.com/watch?v=ZBJ0u9MaKtM[https://www.youtube.com/watch?v=ZBJ0u9MaKtM]
-* https://www.youtube.com/watch?v=UnaNQgzw4zY[Garbage collection in Java, with Animation and discussion of G1 GC]
+* https://www.youtube.com/watch?v=wgQBz2Ldhvk[_Java Performance Puzzlers (Douglas Hawkins)_]
+* https://www.youtube.com/watch?v=8wHx31mvSLY&t=1220s[_JVM Performance Tuning at Twitter (Attila Szegedi, Hungary)_]
+* https://www.youtube.com/watch?v=a-U0so9FfqQ [_JVM Mechanics (Douglas Hawkins)_]
+* https://www.youtube.com/watch?v=ZBJ0u9MaKtM[_https://www.youtube.com/watch?v=ZBJ0u9MaKtM_]
+* https://www.youtube.com/watch?v=UnaNQgzw4zY[_Garbage collection in Java, with Animation and discussion of G1 GC_]
+
+* [_ a _]
+* [_ a _]
