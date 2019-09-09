@@ -6,7 +6,7 @@ Sources:
 . https://www.udemy.com/java-in-depth-become-a-complete-java-engineer/[_Java in Depth (Dheeru Mundluru, Udemy 2019)_]
 . https://www.udemy.com/course/java-9-performance-optimization-and-modularization/[_Java 9 Performance Optimization and Modularization_] https://www.udemy.com/user/packtpublishing/[(packt, Udemy) 2017]
 . https://www.udemy.com/course/master-jmeter-from-basics-performance-load-api-testing/[_Master JMeter from Basics_ (Vaibhav Singhal, Udemy 2018)]
-. https://www.udemy.com/learn-jmeter-from-scratch-performance-load-testing-tool/[_Learn Meter from Scratch (Rahul Shetty, Udemy 2019)]
+. https://www.udemy.com/learn-jmeter-from-scratch-performance-load-testing-tool/[_JMeter from Scratch (Rahul Shetty, Udemy 2019)]
 
 must watch:
 
